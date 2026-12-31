@@ -2,5 +2,6 @@
     "lattice_parameter": 3.85,
     "lattice_structure": "fcc",
     "description": "RuIrRhPtPd data generated from surrogate models using grand canonical MC. energies calculated using VASP",
-    "contact_info": "Jacob Jeffries, jwjeffr@clemson.edu"
+    "contact_info": "Jacob Jeffries, jwjeffr@clemson.edu",
+    "parent_structure": "{\"numbers\": {\"__ndarray__\": [[1], \"int64\", [0]]}, \"positions\": {\"__ndarray__\": [[1, 3], \"float64\", [0.0, 0.0, 0.0]]}, \"cell\": {\"__ndarray__\": [[3, 3], \"float64\", [0.0, 1.925, 1.925, 1.925, 0.0, 1.925, 1.925, 1.925, 0.0]]}, \"pbc\": {\"__ndarray__\": [[3], \"bool\", [true, true, true]]}, \"__ase_objtype__\": \"atoms\"}"
 }

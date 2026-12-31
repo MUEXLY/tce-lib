@@ -29,6 +29,7 @@ class PresetDataset(Enum):
     IRON_CHROME_ALUMINUM_SURROGATE = "iron_chrome_aluminum_surrogate"
     NOBLE_HEA_SURROGATE = "noble_hea_surrogate"
     TUNGSTEN_TANTALUM_GENETIC = "tungsten_tantalum_genetic"
+    HIGH_ENTROPY_TMD = "high_entropy_tmd"
 
 
 @dataclass
@@ -63,6 +64,7 @@ class Dataset:
     lattice_structure: str
     description: str
     contact_info: str
+    parent_structure: Atoms
     configurations: list[Atoms]
 
     def __repr__(self):
@@ -88,6 +90,10 @@ class Dataset:
 
             with (dataset_dir / directory / "metadata.json").open("r") as file:
                 metadata = json.load(file)
+
+            metadata["parent_structure"] = io.jsonio.decode(
+                json.loads(metadata["parent_structure"])
+            )
             
             configurations = []
             for path in (dataset_dir / directory).glob("*.xyz"):

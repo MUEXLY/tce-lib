@@ -11,7 +11,8 @@ from numpy.typing import NDArray
 
 LOGGER = logging.getLogger(__name__)
 
-CUTOFFS: dict[Literal["sc", "bcc", "fcc", "graphene"], NDArray[np.floating]] = {
+
+CUTOFFS: dict[Literal["sc", "bcc", "fcc", "graphene", "1h-tmd"], NDArray[np.floating]] = {
     "sc": np.array([1.0, np.sqrt(2.0), np.sqrt(3.0), 2.0,
                     np.sqrt(5.0), np.sqrt(6.0), 2.0 * np.sqrt(2.0), 3.0,
                     np.sqrt(10.0), np.sqrt(11.0), 2 * np.sqrt(3.0), np.sqrt(13.0),
@@ -26,6 +27,16 @@ CUTOFFS: dict[Literal["sc", "bcc", "fcc", "graphene"], NDArray[np.floating]] = {
                     2.0 * np.sqrt(2.0), np.sqrt(0.5 * 17.0), 3.0, np.sqrt(0.5 * 19.0)]),
     "graphene": np.array([1.0 / np.sqrt(3.0), 1.0, 2.0 / np.sqrt(3.0), np.sqrt(7.0 / 3.0),
                     np.sqrt(3.0), 2.0, np.sqrt(13.0 / 3.0), 4.0 / np.sqrt(3.0)
-                    ])
+                    ]),
+    "1h-tmd": np.array([
+        np.sqrt(1.0 / 3.0 + (3.19 / 6.36) ** 2),
+        1.0,
+        3.19 / 3.18,
+        np.sqrt(4.0 / 3.0 + (3.19 / 6.36) ** 2),
+        np.sqrt(1.0 + (3.19 / 3.18) ** 2),
+        np.sqrt(7.0 / 3.0 + (3.19 / 6.36) ** 2),
+        np.sqrt(3.0),
+        2.0,
+    ])
 }
 r"""Mapping from lattice structure to neighbor cutoffs, in units of the lattice parameter $a$"""

@@ -2,5 +2,6 @@
     "lattice_parameter": 3.6,
     "lattice_structure": "fcc",
     "description": "CoNiCrFeMn data generated from surrogate models. Energies calculated from a MEAM potential (https://doi.org/10.1038/s41524-017-0060-9)",
-    "contact_info": "Jacob Jeffries, jwjeffr@clemson.edu"
+    "contact_info": "Jacob Jeffries, jwjeffr@clemson.edu",
+    "parent_structure": "{\"numbers\": {\"__ndarray__\": [[1], \"int64\", [0]]}, \"positions\": {\"__ndarray__\": [[1, 3], \"float64\", [0.0, 0.0, 0.0]]}, \"cell\": {\"__ndarray__\": [[3, 3], \"float64\", [0.0, 1.8, 1.8, 1.8, 0.0, 1.8, 1.8, 1.8, 0.0]]}, \"pbc\": {\"__ndarray__\": [[3], \"bool\", [true, true, true]]}, \"__ase_objtype__\": \"atoms\"}"
 }

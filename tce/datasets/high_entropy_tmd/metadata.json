@@ -1,0 +1,7 @@
+{
+    "lattice_parameter": 3.18,
+    "lattice_structure": "1h-tmd",
+    "description": "DFT-relaxed (W, Mo, Ta)(S, Se, Te)2 monolayer configurations in the H-phase, with substitutional disorder on both the transition-metal and chalcogen sublattices. Configurations are obtained from the relax dataset of https://github.com/jwjeffr/he-tmd-dataset, associated with the preprint https://arxiv.org/abs/2610.41969. The parent structure corresponds to the ideal unrelaxed primitive cell.",
+    "contact_info": "Jacob Jeffries, jwjeffr@clemson.edu",
+    "parent_structure": "{\"numbers\": {\"__ndarray__\": [[3], \"int64\", [74, 16, 16]]}, \"positions\": {\"__ndarray__\": [[3, 3], \"float64\", [0.0, 0.0, 41.595, 1.59, 0.9179869280115049, 43.19, 1.59, 0.9179869280115049, 40.0]]}, \"cell\": {\"__ndarray__\": [[3, 3], \"float64\", [3.18, 0.0, 0.0, -1.59, 2.753960784034515, 0.0, 0.0, -0.0, 83.19]]}, \"pbc\": {\"__ndarray__\": [[3], \"bool\", [true, true, true]]}, \"__ase_objtype__\": \"atoms\"}"
+}
